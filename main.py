@@ -1,4 +1,5 @@
 import logging
+import asyncio
 import os
 
 from telegram import Update
@@ -42,6 +43,11 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 def main():
+
+
+
+    
+    asyncio.set_event_loop(asyncio.new_event_loop())
     app = (
         Application.builder()
         .token(TOKEN)
